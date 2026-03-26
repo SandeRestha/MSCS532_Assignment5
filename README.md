@@ -19,15 +19,7 @@ This project implements and analyzes the Quicksort algorithm, including both det
 
 ## Files Included
 - `quicksort.py` – Python implementation of both algorithms
-- `quicksort_runtime_graph.png` – Performance comparison graph
-- `report.pdf` – Detailed analysis and findings (APA format)
-
----
-
-## Requirements
-- Python 3.x
-
-No external libraries are required (uses built-in modules only).
+- `MSCS-532-Assignment 5_Shrestha.docx` – Detailed analysis and findings (APA format)
 
 ---
 
